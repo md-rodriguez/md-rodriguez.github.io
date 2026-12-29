@@ -30,7 +30,7 @@ ul,ol{padding:0;list-style:none}.sun{background:var(--sun);color:var(--on)}.sun 
 .say{display:flex;flex-direction:column;justify-content:space-between;gap:40px;padding:22px max(3vw,20px) clamp(28px,4vw,56px) max(5vw,20px)}
 nav{display:flex;flex-wrap:wrap;gap:0 20px}nav a{padding:10px 0;font-weight:600;text-decoration:none}nav a:hover{text-decoration:underline}
 h1{font-size:clamp(40px,5vw,52px);line-height:1.02;margin-bottom:18px}.say p{font-size:19px;line-height:1.5;max-width:34em}
-.hero img{width:100%;height:100%;object-fit:cover;object-position:40% 50%}
+.hero img{width:100%;height:100%;object-fit:cover;object-position:22% 50%}
 @media(max-width:680px){.hero{display:flex;flex-direction:column;min-height:0}.say{display:contents}.say nav{order:0;padding:8px 20px}.hero img{order:1;height:auto;aspect-ratio:4/3}.say div{order:2;padding:26px 20px 36px}}
 </style>
 <header class="hero sun">
@@ -41,18 +41,18 @@ h1{font-size:clamp(40px,5vw,52px);line-height:1.02;margin-bottom:18px}.say p{fon
       <p>I’m an evolutionary biologist and ornithologist. I study how birds cope with a changing world, from their genomes to the field.</p>
     </div>
   </div>
-  <img src="images/hero.jpg" width="1600" height="1067" alt="Marina smiling as a yellow warbler spreads its wings in her hand beside a mist net">
+  <img src="images/river.jpg" width="1600" height="1200" alt="Marina in a denim jacket and beanie, holding a yellow warbler beside a tree-lined river">
 </header>
 
 <main>
 <style>
-.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,72px);align-items:center}
+.about{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
 .about img{border-radius:4px;width:100%}.edu{margin-top:26px;border-top:1px solid var(--line)}
 .edu li{display:grid;grid-template-columns:4em 1fr;padding:9px 0;border-bottom:1px solid var(--line)}
 @media(max-width:680px){.about{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="about"><div class="in about">
-  <img src="images/river.jpg" width="1600" height="1200" loading="lazy" alt="Marina holding a yellow warbler beside a tree-lined river">
+  <img src="images/net.jpg" width="360" height="480" loading="lazy" alt="Marina carefully freeing a small bird from a mist net">
   <div>
     <h2>About</h2>
     <p>My work brings together behavior, physiology and genomics to ask why some populations keep pace with environmental change and others fall behind. I completed my Ph.D. in Biology at Colorado State University in 2025, where my dissertation on yellow warblers received the department’s Outstanding Dissertation Award.</p>
@@ -156,19 +156,25 @@ h1{font-size:clamp(40px,5vw,52px);line-height:1.02;margin-bottom:18px}.say p{fon
 </div></section>
 
 <style>
-.row,.pair{display:flex;gap:12px}.row{margin-bottom:12px}
-.row figure{position:relative}.row img{width:100%;height:auto;border-radius:3px}figcaption{font-size:14px;line-height:1.35;color:var(--soft);padding:7px 0 6px}
-@media(max-width:720px){.row{flex-direction:column}.pair{flex:none!important}}
+.row{display:flex;gap:12px;margin-bottom:12px}.row img{width:100%;border-radius:3px}figcaption{font-size:14px;line-height:1.35;color:var(--soft);padding:7px 0 6px}
+@media(max-width:720px){.row{flex-wrap:wrap}.row figure:first-child{flex:0 0 100%!important}}
 </style>
 <section class="band" id="field"><div class="in">
   <h2>In the field, and above it</h2>
   <div class="row">
-    <div class="pair" style="flex:2.3"><figure style="flex:1.5"><img src="images/mistnet.jpg" width="1200" height="800" loading="lazy" alt="A yellow warbler in a mist net with a hand reaching to free it"><figcaption>Yellow warbler in a mist net</figcaption></figure><figure style="flex:.8"><img src="images/lapwing.jpg" width="960" height="1200" loading="lazy" alt="A southern lapwing held upright in two hands"><figcaption>Southern lapwing</figcaption></figure></div>
-    <div class="pair" style="flex:2.833"><figure style="flex:1.5"><img src="images/lapwing-tag.jpg" width="1200" height="800" loading="lazy" alt="A southern lapwing wearing a small tracking tag on a harness, one wing held open"><figcaption>Lapwing fitted with a tracking tag</figcaption></figure><figure style="flex:1.333"><img src="images/aspens.jpg" width="1200" height="900" loading="lazy" alt="Marina among aspens holding a yellow warbler"><figcaption>Yellow warbler among the aspens</figcaption></figure></div>
+    <figure style="flex:1.500"><img src="images/mistnet.jpg" width="1200" height="800" loading="lazy" alt="A yellow warbler in a mist net with a hand reaching to free it"><figcaption>Yellow Warbler in a mist net</figcaption></figure>
+    <figure style="flex:0.748"><img src="images/swallow.jpg" width="258" height="345" loading="lazy" alt="Marina in a Colorado State cap holding a tree swallow with its wings raised"><figcaption>Tree Swallow</figcaption></figure>
+    <figure style="flex:1.500"><img src="images/lapwing-tag.jpg" width="1200" height="800" loading="lazy" alt="A southern lapwing wearing a small GPS tag on a harness, one wing held open"><figcaption>Southern Lapwing fitted with a GPS tag</figcaption></figure>
   </div>
   <div class="row">
-    <div class="pair" style="flex:2.083"><figure style="flex:.75"><img src="images/scope.jpg" width="900" height="1200" loading="lazy" alt="Marina looking through a spotting scope on a beach"><figcaption>Scanning the shoreline</figcaption></figure><figure style="flex:1.333"><img src="images/coast.jpg" width="1200" height="900" loading="lazy" alt="Marina in a blue jacket on a windy coast at dusk"><figcaption>Dusk on the coast</figcaption></figure></div>
-    <div class="pair" style="flex:1.5"><figure style="flex:.75"><img src="images/challenger.jpg" width="900" height="1200" loading="lazy" alt="Marina standing on the rocky summit of Challenger Point"><figcaption>Challenger Point, Colorado</figcaption></figure><figure style="flex:.75"><img src="images/summit-dog.jpg" width="900" height="1200" loading="lazy" alt="Marina on a rocky summit holding a brown and white spaniel"><figcaption>Summit company</figcaption></figure></div>
+    <figure style="flex:1.333"><img src="images/aspens.jpg" width="1200" height="900" loading="lazy" alt="Marina among aspens holding a yellow warbler"><figcaption>Preparing to band a Yellow Warbler</figcaption></figure>
+    <figure style="flex:0.750"><img src="images/scope.jpg" width="900" height="1200" loading="lazy" alt="Marina looking through a spotting scope on a beach"><figcaption>Scanning the shoreline</figcaption></figure>
+    <figure style="flex:1.333"><img src="images/coast.jpg" width="1200" height="900" loading="lazy" alt="Marina in a blue jacket on a windy coast at dusk"><figcaption>Dusk on the coast</figcaption></figure>
+  </div>
+  <div class="row">
+    <figure style="flex:1.500"><img src="images/camera.jpg" width="1200" height="800" loading="lazy" alt="Marina leaning on a car roof rack with a long-lens camera"><figcaption>Behind the camera</figcaption></figure>
+    <figure style="flex:1.775"><img src="images/boat.jpg" width="1200" height="676" loading="lazy" alt="Marina and a companion on a boat, with cliffs and forested hills behind them"><figcaption>Out on the water</figcaption></figure>
+    <figure style="flex:0.750"><img src="images/summit-dog.jpg" width="900" height="1200" loading="lazy" alt="Marina on a rocky summit holding a brown and white spaniel"><figcaption>Tabeguache Peak, Colorado</figcaption></figure>
   </div>
 </div></section>
 </main>
